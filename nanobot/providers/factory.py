@@ -51,6 +51,10 @@ def make_provider(config: Config) -> LLMProvider:
         from nanobot.providers.github_copilot_provider import GitHubCopilotProvider
 
         provider = GitHubCopilotProvider(default_model=model)
+    elif backend == "gemini_cli":
+        from nanobot.providers.gemini_cli_provider import GeminiCliProvider
+
+        provider = GeminiCliProvider(default_model=model)
     elif backend == "anthropic":
         from nanobot.providers.anthropic_provider import AnthropicProvider
 

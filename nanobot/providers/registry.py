@@ -96,6 +96,16 @@ PROVIDERS: tuple[ProviderSpec, ...] = (
         is_direct=True,
     ),
 
+    # === Gemini CLI YOLO Mode ==============================================
+    ProviderSpec(
+        name="gemini_cli",
+        keywords=("gemini-cli", "yolo"),
+        env_key="",
+        display_name="Gemini CLI (YOLO)",
+        backend="gemini_cli",
+        is_direct=True,
+    ),
+
     # === Azure OpenAI (direct API calls with API version 2024-10-21) =====
     ProviderSpec(
         name="azure_openai",
